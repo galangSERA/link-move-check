@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Link check</title>
+<style>
+body { font: 18px/1.4 system-ui, sans-serif; margin: 24px 16px; max-width: 480px; }
+a, button { display: block; box-sizing: border-box; width: 100%; margin: 0 0 16px; padding: 16px; border: 1px solid #666; border-radius: 8px; background: #fff; color: #0645ad; font: inherit; text-align: left; text-decoration: none; }
+</style>
+</head>
+<body>
+<h1>Link check</h1>
+<a href="https://staging.toreca-musou-shop.com/mypage">1. My page</a>
+<a href="https://staging.toreca-musou-shop.com/mypage" target="_blank">2. My page in a new tab</a>
+<a href="https://staging.toreca-musou-shop.com/mypage/orders">3. Order history</a>
+<button type="button" id="move">4. My page by script</button>
+<script>
+document.getElementById('move').addEventListener('click', function () {
+  location.replace('https://staging.toreca-musou-shop.com/mypage');
+});
+</script>
+</body>
+</html>
